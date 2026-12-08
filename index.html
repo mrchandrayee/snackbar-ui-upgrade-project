@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Snackbar UI Upgrade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>SNACKBAR UI UPGRADE</h1>
+    <p>HTML | CSS</p>
+  </header>
+
+  <section class="demo">
+    <h2>Basic Snackbar</h2>
+    <div class="basic-snackbar snackbar" id="basicSnackbar" role="status">
+      <span class="basic-icon" aria-hidden="true">i</span>
+      <span class="basic-message">New update available.</span>
+      <button class="dismiss-btn" id="basicDismiss">Dismiss</button>
+      <button class="close-btn" id="basicClose" aria-label="Close basic snackbar">×</button>
+    </div>
+    <button class="reopen-btn" id="reopenBasic">Show basic snackbar again</button>
+  </section>
+
+  <section class="demo premium-demo">
+    <h2>Premium Snackbar</h2>
+    <div class="premium-snackbar snackbar" id="premiumSnackbar" role="status">
+      <div class="premium-left-side">
+        <div class="premium-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 3.5a6 6 0 0 0-6 6v3.2l-1.5 2.5h15L18 12.7V9.5a6 6 0 0 0-6-6Z"/><path d="M9.5 18a2.6 2.6 0 0 0 5 0"/></svg>
+        </div>
+      </div>
+      <div class="premium-right-side">
+        <div class="premium-content">
+          <h3>New Update Available</h3>
+          <p>Version 3.2 includes performance improvements.</p>
+        </div>
+        <div class="premium-right">
+          <button class="action-btn" id="learnMore">Learn More</button>
+          <button class="close-btn" id="premiumClose" aria-label="Close premium snackbar">×</button>
+        </div>
+      </div>
+      <span class="progress" id="progress"></span>
+    </div>
+    <button class="reopen-btn" id="reopenPremium">Show premium snackbar again</button>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <section class="code-grid" aria-label="Readable code snippets from the video">
+    <div class="code-window">
+      <div class="window-head"><i></i><i></i><i></i><b>HTML</b></div>
+      <pre><code>&lt;div class="premium-left-side"&gt;
+  &lt;div class="premium-icon"&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class="premium-right-side"&gt;
+  &lt;div class="premium-content"&gt;
+    &lt;h3&gt;New Update Available&lt;/h3&gt;
+    &lt;p&gt;Version 3.2 includes.....&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="premium-right"&gt;
+    &lt;button class="action-btn"&gt;&lt;/button&gt;
+    &lt;button class="close"&gt;
+      &lt;i class="fa-solid fa-xmark"&gt;&lt;/i&gt;
+    &lt;/button&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;span class="progress"&gt;&lt;/span&gt;</code></pre>
+    </div>
+    <div class="code-window">
+      <div class="window-head"><i></i><i></i><i></i><b>CSS</b></div>
+      <pre><code><em>.premium-icon</em> {
+  width: 32px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(255,255,255,.18);
+  color: #fff;
+  box-shadow: 0 12px 25px
+    rgba(255,255,255,.18);
+}
+
+<em>.action-btn</em> {
+  background: linear-gradient(135deg,
+    #5B3DF5, #7C4DFF, #9F67FF);
+  background-size: 200% 200%;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 500;
+  box-shadow: 0 14px 28px
+    rgba(91,61,245,.28);
+  transition: .35s;
+}</code></pre>
+    </div>
+  </section>
+  <footer>Follow For More UI Inspiration</footer>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
